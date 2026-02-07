@@ -1,0 +1,394 @@
+<!DOCTYPE hml>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aluguel - Sinta-se em casa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#13a4ec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              "display": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .filled-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#111618] dark:text-white transition-colors duration-200">
+<!-- Header / Nav -->
+<header class="sticky top-0 z-50 w-full border-b border-solid border-gray-200 dark:border-gray-800 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="max-w-7xl mx-auto px-4 md:px-10 py-3 flex items-center justify-between">
+<div class="flex items-center gap-2 text-primary">
+<div class="size-8">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 4H30.6666V17.3334H17.3334V30.6666H4V44H44V4Z"></path>
+</svg>
+</div>
+<h2 class="text-[#111618] dark:text-white text-xl font-extrabold leading-tight tracking-tight">AluguelPremium</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-[#111618] dark:text-gray-200 text-sm font-semibold hover:text-primary transition-colors" href="#">Explorar</a>
+<a class="text-[#111618] dark:text-gray-200 text-sm font-semibold hover:text-primary transition-colors" href="#">Ajuda</a>
+<a class="text-[#111618] dark:text-gray-200 text-sm font-semibold hover:text-primary transition-colors" href="#">Seja um Anfitrião</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined text-xl">language</span>
+</button>
+<button class="flex items-center gap-2 border border-gray-300 dark:border-gray-700 p-1.5 pl-3 rounded-full hover:shadow-md transition-shadow bg-white dark:bg-gray-800">
+<span class="material-symbols-outlined text-gray-500">menu</span>
+<span class="material-symbols-outlined text-gray-400 text-3xl filled-icon">account_circle</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-4 md:px-10">
+<!-- Hero Section -->
+<section class="mt-6">
+<div class="relative rounded-xl overflow-hidden min-h-[520px] flex items-center justify-center p-6 text-center">
+<div class="absolute inset-0 z-0">
+<img alt="Luxury villa with infinity pool at sunset" class="w-full h-full object-cover" data-alt="Luxury villa with infinity pool at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv2x0_4YyJi0CgXdK_5EF_F7R6aJNpHVwhTucV8PQvjOTUkR3fUl2l8tidxO0M05HWBfDW-jFOilgZAV3IhOapXUCv7LkaU2ptwLZZpRu9zoqeSRQGSw_9_cyrFj_AY112lL2j6Q9B9gUH689BEU5Q06Jlznxw5LYWD8wZrRRtGxphMkxkZbztq6Ucp8M05r5H4Xw36waucKQvBD6xyOTJafzx-uHDv3SnEiYjk6y4v_5_ADmvEGM2jykNklbhApa_Bo-YcRO2rg-q"/>
+<div class="absolute inset-0 bg-black/30"></div>
+</div>
+<div class="relative z-10 max-w-2xl">
+<h1 class="text-white text-4xl md:text-6xl font-black mb-4 drop-shadow-lg leading-tight">
+                        Sinta-se em casa, em qualquer lugar
+                    </h1>
+<p class="text-white/90 text-lg md:text-xl font-medium mb-10 drop-shadow-md">
+                        Encontre estadias curtas ou de longa duração em moradias incríveis.
+                    </p>
+<!-- Search Bar Integrated -->
+<div class="bg-white dark:bg-gray-900 rounded-full p-2 shadow-2xl flex flex-col md:flex-row items-center gap-2 md:gap-0 max-w-4xl mx-auto border border-gray-100 dark:border-gray-800">
+<div class="flex-1 w-full px-6 py-2 text-left border-r-0 md:border-r border-gray-200 dark:border-gray-700">
+<span class="block text-[10px] font-bold uppercase text-gray-500 tracking-wider">Onde?</span>
+<input class="w-full border-none p-0 focus:ring-0 text-sm bg-transparent placeholder-gray-400" placeholder="Destinos próximos" type="text"/>
+</div>
+<div class="flex-1 w-full px-6 py-2 text-left border-r-0 md:border-r border-gray-200 dark:border-gray-700">
+<span class="block text-[10px] font-bold uppercase text-gray-500 tracking-wider">Quando?</span>
+<input class="w-full border-none p-0 focus:ring-0 text-sm bg-transparent placeholder-gray-400" placeholder="Insira as datas" type="text"/>
+</div>
+<div class="flex-1 w-full px-6 py-2 text-left">
+<span class="block text-[10px] font-bold uppercase text-gray-500 tracking-wider">Quem?</span>
+<input class="w-full border-none p-0 focus:ring-0 text-sm bg-transparent placeholder-gray-400" placeholder="Hóspedes" type="text"/>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white p-4 rounded-full flex items-center justify-center transition-all">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Categories / Chips -->
+<section class="mt-8 overflow-x-auto no-scrollbar">
+<div class="flex gap-8 py-4 border-b border-gray-100 dark:border-gray-800">
+<button class="flex flex-col items-center gap-2 min-w-[70px] text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary group transition-all">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">waves</span>
+<span class="text-xs font-semibold">Praia</span>
+</button>
+<button class="flex flex-col items-center gap-2 min-w-[70px] text-primary border-b-2 border-primary pb-2">
+<span class="material-symbols-outlined text-2xl">bungalow</span>
+<span class="text-xs font-semibold">Cabanas</span>
+</button>
+<button class="flex flex-col items-center gap-2 min-w-[70px] text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary group transition-all">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">apartment</span>
+<span class="text-xs font-semibold">Aptos</span>
+</button>
+<button class="flex flex-col items-center gap-2 min-w-[70px] text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary group transition-all">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">forest</span>
+<span class="text-xs font-semibold">No Campo</span>
+</button>
+<button class="flex flex-col items-center gap-2 min-w-[70px] text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary group transition-all">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">calendar_month</span>
+<span class="text-xs font-semibold">Longa Estadia</span>
+</button>
+<button class="flex flex-col items-center gap-2 min-w-[70px] text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary group transition-all">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">brush</span>
+<span class="text-xs font-semibold">Design</span>
+</button>
+<button class="flex flex-col items-center gap-2 min-w-[70px] text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary group transition-all">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">pool</span>
+<span class="text-xs font-semibold">Piscinas</span>
+</button>
+<button class="flex flex-col items-center gap-2 min-w-[70px] text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary group transition-all">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">castle</span>
+<span class="text-xs font-semibold">Mansões</span>
+</button>
+<button class="flex flex-col items-center gap-2 min-w-[70px] text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary group transition-all">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">filter_list</span>
+<span class="text-xs font-semibold">Filtros</span>
+</button>
+</div>
+</section>
+<!-- Featured Properties Grid -->
+<section class="mt-8 mb-20">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-2xl font-bold tracking-tight text-[#111618] dark:text-white">Propriedades em Destaque</h2>
+<a class="text-sm font-semibold text-primary flex items-center gap-1 hover:underline" href="#">Ver tudo <span class="material-symbols-outlined text-sm">chevron_right</span></a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-10">
+<!-- Property Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-square overflow-hidden rounded-xl mb-3">
+<img alt="Modern cabin in the forest" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Modern geometric cabin surrounded by tall trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6AiQnEOjHzVBIba9x4s63FfD9Hzjn1vCUfnY8pJ_aaGqi2Datp5aY0KVk17QwL_9BWNVHSNEagB4u6o-261tS4g5nuOvsfzFWXtODyYA_uTNeQYu7ZBvwWEjGKU-L7SPlX-37VkQXBDxRbk9xoseJGs-zvLtYpcYNULYtNsmbAAP7dYo0NxPm9zixZWULUF6wsteRtCWYcsHzUWiVKa6iEMDRNMq1x1Y7TOPwMe-34sW8v9akxvecWFHL6w0Eog6dyvQDzxaG7Jwm"/>
+<button class="absolute top-3 right-3 text-white/80 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-bold text-[#111618] dark:text-white">Cabana Moderna, Gramado</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Design minimalista na serra</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-2">15-20 de Dezembro</p>
+<p class="font-bold"><span class="text-[#111618] dark:text-white">R$ 850</span> <span class="text-gray-500 dark:text-gray-400 font-normal">/ noite</span></p>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm filled-icon text-yellow-500">star</span>
+<span class="text-sm font-medium">4.92</span>
+</div>
+</div>
+</div>
+<!-- Property Card 2 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-square overflow-hidden rounded-xl mb-3">
+<img alt="Beach house with sea view" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Modern beach house with large windows overlooking ocean" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8-lTsJPW_P0bZOOwHr0O7UI5kAVRIe-teWVDKnWmsxgvOeKZznjcvrJxE5xsHtIlN_GXChgaQGC9G2X4T78uHpJeNQMEy6QexT8FCKHDszJkl99Pm1Hh3HV9RApkebO8G43ftrS-04mqSe39Bgk3z6Cqyhlyckjl4OvwxKW-xvuLeb2uL_Z5wVjvrykwGaXGmrIyGYuBeoe8g9MYI9byxEK9AhubfPu3fm9a0msfuKksa7-_BH9NT88oqOaac2dvEgE3Av13PgwOo"/>
+<button class="absolute top-3 right-3 text-white/80 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-bold text-[#111618] dark:text-white">Refúgio à Beira Mar, Florianópolis</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Pé na areia com deck privado</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-2">10-15 de Jan</p>
+<p class="font-bold"><span class="text-[#111618] dark:text-white">R$ 1.200</span> <span class="text-gray-500 dark:text-gray-400 font-normal">/ noite</span></p>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm filled-icon text-yellow-500">star</span>
+<span class="text-sm font-medium">4.88</span>
+</div>
+</div>
+</div>
+<!-- Property Card 3 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-square overflow-hidden rounded-xl mb-3">
+<img alt="Minimalist city apartment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Modern minimalist city apartment interior with plants" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbpMAZ2BzAspw-D9Mfh3ddDhe6rZz-wJCZi4PiWbirwzcs0AgLjq1V5ErRKFsVr6d-U2AX7zva_-siJVDLpgzJHWuG6pvvvDYhHHu9UDlVZgiLuN7kf4HUR_-BbSWRZjsXii_lO-fOsI0-5lvS__KgPVAiIJ6LBDzQYG8tiI2dyjbXIQyUKkWXdJut59TqBW4jltX-kLca7G7V6GMFSFFuizM6XoXsgTMhNK3rT240osWdWtIzLa8XcyImnXzd3NLHbQ8NJ97ROYAm"/>
+<button class="absolute top-3 right-3 text-white/80 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-bold text-[#111618] dark:text-white">Loft Industrial, São Paulo</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Coração da Vila Madalena</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-2">Disponível agora</p>
+<p class="font-bold"><span class="text-[#111618] dark:text-white">R$ 5.400</span> <span class="text-gray-500 dark:text-gray-400 font-normal">/ mês</span></p>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm filled-icon text-yellow-500">star</span>
+<span class="text-sm font-medium">4.98</span>
+</div>
+</div>
+</div>
+<!-- Property Card 4 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-square overflow-hidden rounded-xl mb-3">
+<img alt="Luxury farmhouse with lawn" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Luxury farmhouse with expansive green lawn and mountains" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxYIaE7bNVPe4W5lEB5wOSpSyA157dMYXMZu7DpNXGOZaRzUHDGPkaS5r77CS73msAJIv6g4TOR_SKP-7u-XaOLLGyCv0yyuzhRvv6iagdS2Kmmb2F2aDvkE4yXxARjA4xmB6SNL7DjV7259JgXke0lKqSDQrcdcE9_cWo_VScPbyjKowX96JyAGFfVCzew-oAUe86KJQnybpmCB6-bLb0MBSlQH3vixnoCEMmECkOtVx2WKJElFfrREYzQSW7yMhUB1AYwXjTnvRy"/>
+<button class="absolute top-3 right-3 text-white/80 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-bold text-[#111618] dark:text-white">Casa de Campo, Campos do Jordão</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Vista panorâmica da montanha</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-2">02-08 de Fevereiro</p>
+<p class="font-bold"><span class="text-[#111618] dark:text-white">R$ 950</span> <span class="text-gray-500 dark:text-gray-400 font-normal">/ noite</span></p>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm filled-icon text-yellow-500">star</span>
+<span class="text-sm font-medium">4.95</span>
+</div>
+</div>
+</div>
+<!-- Property Card 5 (Repeated for Grid demonstration) -->
+<div class="group cursor-pointer">
+<div class="relative aspect-square overflow-hidden rounded-xl mb-3">
+<img alt="A-frame cabin in snow" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A-frame wooden cabin in a snowy landscape" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVxKTauUdcgBlAqD8rP02Y7akGDRsBRC6fLJCxbJcP43Xa0tBBIB8bHgsdOhOAs8NVEU0XBMdOy2uF96eYnCTCA2j3ZyunqwSLxEBtzlXIGZnIWpJRQ6Y2qPbuldrP-q1GihcyLWBTCx_Srtm0W-Z6fyhwLE2yu3469-pD_TLSjN0L6OYz7LrOJX9yLppKExAsZOzh1fFrcPbLu9hzvBJzQ-WiqbzU5BHtcQQDQrqT-XYc337dhyNyJHE6-gGWZ0F3GYtv0muETJ7q"/>
+<button class="absolute top-3 right-3 text-white/80 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-bold text-[#111618] dark:text-white">Chalé Alpino, Urupema</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Experiência neve e lareira</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-2">12-18 de Julho</p>
+<p class="font-bold"><span class="text-[#111618] dark:text-white">R$ 620</span> <span class="text-gray-500 dark:text-gray-400 font-normal">/ noite</span></p>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm filled-icon text-yellow-500">star</span>
+<span class="text-sm font-medium">4.75</span>
+</div>
+</div>
+</div>
+<!-- Property Card 6 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-square overflow-hidden rounded-xl mb-3">
+<img alt="Luxury apartment interior" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Modern high-end apartment with floor to ceiling windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAimsPY5nvf02KPlUbrJWiURApejTkjpOmHssPuXoT9n3erg9TfbIb0-e0KfJwcDnGSCmwbZhXMqPQl70S5HMLkLBdMkI-9fCJStMdl_uTpz5J5ektB4fO6eeTg_kyBFYPZaoA5vK4UBapKSmy5PVywbfDAIUIdQTbBt3nX-aHAvR4m8V7M1W3Gr5HD0Dc-EN66tS6BVJ0tl5EtsLNuk7yVsPVkNZeSfQsU3LZH2GywCHC9t4aHFks6jxE-GxNYLFWJUMjaP1dp0LZ"/>
+<button class="absolute top-3 right-3 text-white/80 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-bold text-[#111618] dark:text-white">Penthouse Luxuosa, Curitiba</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Vista 360 do Batel</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-2">20-25 de Dezembro</p>
+<p class="font-bold"><span class="text-[#111618] dark:text-white">R$ 2.500</span> <span class="text-gray-500 dark:text-gray-400 font-normal">/ noite</span></p>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm filled-icon text-yellow-500">star</span>
+<span class="text-sm font-medium">5.00</span>
+</div>
+</div>
+</div>
+<!-- Property Card 7 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-square overflow-hidden rounded-xl mb-3">
+<img alt="Villa with large pool" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Spanish style villa with large circular pool" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnt3ZEHg5aYhfAtc1mv2yscf5J4lGNfdOd2gpv2Db9WmGbF2aPlXbS5OjndPOmCboTC42wfUydta_tzpTzpgaXHbP5DBl2FIhnF-6LuPOf9O32RsCjkR8E2PX2qehx0sq-6kaJyWLd-mlI5PU24z6zrql9bQE6oacf9m1h6s3V-o9DBGIObvhEz2OMGgGDeojqGR7EXkt1euGY7yKPUaqewOE3Jq5VfDO5mDk6sajq6p7nPJJPLMyA6wG6SpI8vJgcSYoFLJS8TVmS"/>
+<button class="absolute top-3 right-3 text-white/80 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-bold text-[#111618] dark:text-white">Mansão Mediterrânea, Búzios</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Para toda a família</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-2">Março de 2024</p>
+<p class="font-bold"><span class="text-[#111618] dark:text-white">R$ 3.800</span> <span class="text-gray-500 dark:text-gray-400 font-normal">/ noite</span></p>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm filled-icon text-yellow-500">star</span>
+<span class="text-sm font-medium">4.91</span>
+</div>
+</div>
+</div>
+<!-- Property Card 8 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-square overflow-hidden rounded-xl mb-3">
+<img alt="Luxury modern house" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Modern geometric mansion with white walls and glass" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQEbOZy2MQZHtkPvZSJtdwi5F6Xznm7xppcbRHoGClx1IXM-gzcJRefaL3381-nwp36f3CCTdilnjsAtgjoWyFN0m8F0WQxdgX8Mw7-aW2_TgyyhGbXufihNkDWKzZEVedBvJq0JVV6zq_sgmGfl6DObEBkZtV4z30crmZ8D6yJeL5Rb65KMQENyGF8KVwIpRchv4bo1secGiB068JIoOQ--GCJnolCofsadXGGDu4XvcDmjnkQD9AkWwuf3sRQl8l7jebQXIFXgvO"/>
+<button class="absolute top-3 right-3 text-white/80 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-bold text-[#111618] dark:text-white">Villa Contemporânea, Brasília</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Arquitetura icônica no Lago Sul</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-2">Disponível em Abril</p>
+<p class="font-bold"><span class="text-[#111618] dark:text-white">R$ 1.100</span> <span class="text-gray-500 dark:text-gray-400 font-normal">/ noite</span></p>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm filled-icon text-yellow-500">star</span>
+<span class="text-sm font-medium">4.97</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-gray-100 dark:bg-gray-950 border-t border-gray-200 dark:border-gray-800 py-12">
+<div class="max-w-7xl mx-auto px-4 md:px-10">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+<div>
+<h4 class="font-bold mb-4">Atendimento</h4>
+<ul class="space-y-2 text-sm text-gray-600 dark:text-gray-400">
+<li><a class="hover:underline" href="#">Central de Ajuda</a></li>
+<li><a class="hover:underline" href="#">AirCover</a></li>
+<li><a class="hover:underline" href="#">Anti-discriminação</a></li>
+<li><a class="hover:underline" href="#">Apoio a pessoas com deficiência</a></li>
+<li><a class="hover:underline" href="#">Opções de cancelamento</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">Hospedagem</h4>
+<ul class="space-y-2 text-sm text-gray-600 dark:text-gray-400">
+<li><a class="hover:underline" href="#">Anuncie seu espaço</a></li>
+<li><a class="hover:underline" href="#">AirCover para anfitriões</a></li>
+<li><a class="hover:underline" href="#">Recursos para anfitriões</a></li>
+<li><a class="hover:underline" href="#">Fórum da comunidade</a></li>
+<li><a class="hover:underline" href="#">Hospedagem responsável</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">AluguelPremium</h4>
+<ul class="space-y-2 text-sm text-gray-600 dark:text-gray-400">
+<li><a class="hover:underline" href="#">Newsroom</a></li>
+<li><a class="hover:underline" href="#">Novos recursos</a></li>
+<li><a class="hover:underline" href="#">Carreiras</a></li>
+<li><a class="hover:underline" href="#">Investidores</a></li>
+<li><a class="hover:underline" href="#">Gift Cards</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">Mantenha contato</h4>
+<div class="flex gap-4">
+<button class="size-8 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors hover:text-white">
+<span class="material-symbols-outlined text-sm">share</span>
+</button>
+<button class="size-8 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors hover:text-white">
+<span class="material-symbols-outlined text-sm">chat</span>
+</button>
+<button class="size-8 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors hover:text-white">
+<span class="material-symbols-outlined text-sm">mail</span>
+</button>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-200 dark:border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500 dark:text-gray-400">
+<div class="flex items-center gap-4">
+<span>© 2024 AluguelPremium, Inc.</span>
+<a class="hover:underline" href="#">Privacidade</a>
+<a class="hover:underline" href="#">Termos</a>
+<a class="hover:underline" href="#">Mapa do site</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="flex items-center gap-2 font-bold hover:underline">
+<span class="material-symbols-outlined text-base">language</span>
+                        Português (BR)
+                    </button>
+<button class="flex items-center gap-2 font-bold hover:underline">
+                        R$ BRL
+                    </button>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
